@@ -1,0 +1,522 @@
+{
+  "corpus_version": "1.0.0",
+  "last_verified": "2026-01-15",
+  "jurisdictions_covered": [
+    "Andhra Pradesh",
+    "Telangana",
+    "All India (Central)"
+  ],
+  "schemes": [
+    {
+      "scheme_id": "rythu-bharosa-pm-kisan",
+      "category": "farmer_support",
+      "jurisdiction": "Andhra Pradesh",
+      "name_en": "Annadata Sukhibhava / Rythu Bharosa & PM-KISAN Farmer Support",
+      "name_te": "అన్నదాత సుఖీభవ / రైతు భరోసా మరియు పిఎం-కిసాన్ రైతు సహాయ పథకం",
+      "transliteration_tags": [
+        "rythu bharosa",
+        "raithu bharosa",
+        "rythu bandhu",
+        "annadata sukhibhava",
+        "pm kisan",
+        "panta sahayam",
+        "kisan dabbulu",
+        "vyavasayam"
+      ],
+      "official_portal": "https://pmkisan.gov.in / https://karshak.ap.gov.in",
+      "helpline": "155261 / 1902",
+      "summary_en": "Annual direct income investment support for landowning small and marginal farmer families and eligible tenant cultivators to cover seed, fertilizer, and cultivation expenses before Kharif and Rabi seasons.",
+      "summary_te": "ఖరీఫ్ మరియు రబీ పంటల ముందు విత్తనాలు, ఎరువులు మరియు సాగు ఖర్చుల కోసం సన్న, చిన్నకారు భూమి కలిగిన రైతు కుటుంబాలకు మరియు అర్హులైన కౌలు రైతులకు వార్షిక ఆర్థిక పెట్టుబడి సహాయం.",
+      "benefits_en": "Up to Rs. 13,500 to Rs. 20,000 per farmer family per year via Direct Benefit Transfer (DBT) in three installments linked to Aadhaar-seeded bank accounts.",
+      "benefits_te": "ఆధార్ అనుసంధానిత బ్యాంకు ఖాతాలకు మూడు విడతల్లో నేరుగా నగదు బదిలీ (DBT) ద్వారా సంవత్సరానికి రూ. 13,500 నుండి రూ. 20,000 వరకు పెట్టుబడి సహాయం.",
+      "eligibility_rules": {
+        "min_age": 18,
+        "max_age": 85,
+        "max_annual_income_inr": 300000,
+        "allowed_occupations": ["farmer", "tenant_farmer", "agricultural_worker"],
+        "allowed_states": ["Andhra Pradesh", "Telangana", "All India"],
+        "allowed_genders": ["any"],
+        "min_landholding_acres": 0.1,
+        "max_landholding_acres": 5.0,
+        "requires_student": false,
+        "rule_section_ref": "Section 2.1 - Landholding & Cultivator Eligibility"
+      },
+      "sections": [
+        {
+          "section_id": "SEC-RB-1",
+          "section_title_en": "Section 1.1 - Objective & Financial Assistance",
+          "section_title_te": "విభాగం 1.1 - ఉద్దేశ్యం మరియు ఆర్థిక సహాయం",
+          "content_en": "Eligible farmer families receive direct financial investment support of Rs. 13,500 to Rs. 20,000 per annum (combining PM-KISAN Rs. 6,000 central share and state top-up) credited directly to Aadhaar-linked bank accounts before sowing seasons.",
+          "content_te": "అర్హులైన రైతు కుటుంబాలకు విత్తనాలు వేసే సీజన్ కంటే ముందుగానే ఆధార్ అనుసంధానిత బ్యాంకు ఖాతాల్లోకి సంవత్సరానికి రూ. 13,500 నుండి రూ. 20,000 వరకు (పిఎం-కిసాన్ కేంద్ర వాటా రూ. 6,000 మరియు రాష్ట్ర ప్రభుత్వ సహాయం కలిపి) నేరుగా జమ చేయబడుతుంది.",
+          "keywords": ["farmer", "investment support", "dbt", "kharif", "rabi", "pm-kisan", "seed", "fertilizer", "agriculture"],
+          "transliteration_tags": ["rythu", "raithu", "panta", "vyavasayam", "dbt", "kisan"]
+        },
+        {
+          "section_id": "SEC-RB-2",
+          "section_title_en": "Section 2.1 - Landholding & Cultivator Eligibility",
+          "section_title_te": "విభాగం 2.1 - భూమి పరిమితి మరియు సాగుదారుల అర్హత",
+          "content_en": "Applicant must be at least 18 years old, actively engaged in agriculture as a farmer or registered tenant farmer, holding cultivable land between 0.1 acres and 5.0 acres, with annual family income not exceeding Rs. 3,00,000. Income tax payees and institutional landholders are excluded.",
+          "content_te": "దరఖాస్తుదారుకు కనీసం 18 సంవత్సరాలు నిండి ఉండాలి. 0.1 ఎకరాల నుండి 5.0 ఎకరాల లోపు సాగు భూమి కలిగిన రైతు లేదా గుర్తింపు పొందిన కౌలు రైతు అయి ఉండాలి. కుటుంబ వార్షిక ఆదాయం రూ. 3,00,000 మించకూడదు. ఆదాయపు పన్ను చెల్లింపుదారులు అనర్హులు.",
+          "keywords": ["landholding", "5 acres", "tenant farmer", "income limit", "exclusion", "eligibility"],
+          "transliteration_tags": ["bhoomi", "ekaralu", "koulu rythu", "arhata"]
+        },
+        {
+          "section_id": "SEC-RB-3",
+          "section_title_en": "Section 3.1 - Required Documents & e-KYC",
+          "section_title_te": "విభాగం 3.1 - అవసరమైన పత్రాలు మరియు ఈ-కేవైసీ",
+          "content_en": "Beneficiaries must complete Aadhaar e-KYC, link land passbook (Pattadar Passbook / Webland record) or Crop Cultivator Rights Card (CCRC) for tenant farmers, and ensure NPCI Aadhaar seeding on their bank account.",
+          "content_te": "లబ్ధిదారులు ఆధార్ ఈ-కేవైసీ పూర్తి చేసి, పట్టాదారు పాసుపుస్తకం లేదా కౌలు రైతు గుర్తింపు కార్డు (CCRC) సమర్పించాలి. బ్యాంకు ఖాతాకు NPCI ఆధార్ లింక్ తప్పనిసరి.",
+          "keywords": ["ekyc", "aadhaar", "pattadar passbook", "ccrc", "documents"],
+          "transliteration_tags": ["passbook", "ekyc", "aadhaar", "patralu"]
+        }
+      ]
+    },
+    {
+      "scheme_id": "vidya-deevena-scholarship",
+      "category": "scholarship",
+      "jurisdiction": "Andhra Pradesh",
+      "name_en": "Post-Matric Tuition Fee Reimbursement (Vidya Deevena / ePASS)",
+      "name_te": "పోస్ట్-మెట్రిక్ ట్యూషన్ ఫీజు రీయింబర్స్‌మెంట్ (విద్యా దీవెన / ఈ-పాస్)",
+      "transliteration_tags": [
+        "vidya deevena",
+        "jagananna vidya deevena",
+        "epass",
+        "scholarship",
+        "fee reimbursement",
+        "chaduvu",
+        "college fees"
+      ],
+      "official_portal": "https://jnanabhumi.ap.gov.in / https://telanganaepass.cgg.gov.in",
+      "helpline": "1902",
+      "summary_en": "Full tuition fee reimbursement scheme for economically weaker students pursuing ITI, Polytechnic, Degree, Engineering, Medicine, and Postgraduate courses in recognized colleges.",
+      "summary_te": "గుర్తింపు పొందిన కళాశాలల్లో ఐటిఐ, పాలిటెక్నిక్, డిగ్రీ, ఇంజనీరింగ్, మెడిసిన్ మరియు పిజి కోర్సులు చదువుతున్న ఆర్థికంగా వెనుకబడిన విద్యార్థులకు పూర్తి ట్యూషన్ ఫీజు రీయింబర్స్‌మెంట్ పథకం.",
+      "benefits_en": "100% reimbursement of prescribed tuition, special, and examination fees in quarterly installments directly to the mother's or student's bank account, subject to 75% attendance.",
+      "benefits_te": "75% హాజరుకు లోబడి తల్లి లేదా విద్యార్థి బ్యాంకు ఖాతాలోకి త్రైమాసిక విడతల్లో 100% ట్యూషన్, ప్రత్యేక మరియు పరీక్షా ఫీజుల రీయింబర్స్‌మెంట్.",
+      "eligibility_rules": {
+        "min_age": 16,
+        "max_age": 35,
+        "max_annual_income_inr": 250000,
+        "allowed_occupations": ["student"],
+        "allowed_states": ["Andhra Pradesh", "Telangana"],
+        "allowed_genders": ["any"],
+        "min_landholding_acres": null,
+        "max_landholding_acres": 10.0,
+        "requires_student": true,
+        "rule_section_ref": "Section 2.1 - Student Income & Attendance Criteria"
+      },
+      "sections": [
+        {
+          "section_id": "SEC-VD-1",
+          "section_title_en": "Section 1.1 - Covered Courses & Fee Structure",
+          "section_title_te": "విభాగం 1.1 - వర్తించే కోర్సులు మరియు ఫీజు వివరాలు",
+          "content_en": "Covers regular students enrolled under convener quota in ITI, Polytechnic, Undergraduate, B.Tech, MBBS, MBA, MCA, and PG programs at government, aided, and affiliated private institutions.",
+          "content_te": "ప్రభుత్వ, ఎయిడెడ్ మరియు గుర్తింపు పొందిన ప్రైవేట్ కళాశాలల్లో కన్వీనర్ కోటా కింద ఐటిఐ, పాలిటెక్నిక్, డిగ్రీ, బీటెక్, ఎంబీబీఎస్, ఎంబీఏ, ఎంసీఏ మరియు పిజి కోర్సులు చదివే విద్యార్థులకు ఈ పథకం వర్తిస్తుంది.",
+          "keywords": ["tuition fee", "reimbursement", "scholarship", "degree", "btech", "polytechnic", "iti", "college"],
+          "transliteration_tags": ["vidya", "chaduvu", "college", "fees", "scholarship"]
+        },
+        {
+          "section_id": "SEC-VD-2",
+          "section_title_en": "Section 2.1 - Student Income & Attendance Criteria",
+          "section_title_te": "విభాగం 2.1 - విద్యార్థి ఆదాయ మరియు హాజరు అర్హతలు",
+          "content_en": "Student must be aged 16 to 35, enrolled full-time in a post-matric course in Andhra Pradesh or Telangana, with annual family income below Rs. 2,50,000 and wet/dry landholding under 10 acres. Minimum 75% semester attendance is mandatory.",
+          "content_te": "విద్యార్థి వయస్సు 16 నుండి 35 సంవత్సరాల మధ్య ఉండాలి. ఆంధ్రప్రదేశ్ లేదా తెలంగాణలో పోస్ట్-మెట్రిక్ కోర్సులో పూర్తికాల విద్యార్థిగా ఉండాలి. కుటుంబ వార్షిక ఆదాయం రూ. 2,50,000 లోపు మరియు 75% హాజరు తప్పనిసరి.",
+          "keywords": ["75% attendance", "2.5 lakh", "income certificate", "post-matric", "student"],
+          "transliteration_tags": ["aadayam", "hajaru", "vidyarthi"]
+        }
+      ]
+    },
+    {
+      "scheme_id": "vasathi-deevena-hostel",
+      "category": "scholarship",
+      "jurisdiction": "Andhra Pradesh",
+      "name_en": "Student Hostel & Boarding Allowance (Vasathi Deevena)",
+      "name_te": "విద్యార్థి వసతి మరియు భోజన సహాయం (వసతి దీవెన)",
+      "transliteration_tags": [
+        "vasathi deevena",
+        "hostel dabbulu",
+        "boarding allowance",
+        "mess charges",
+        "student hostel"
+      ],
+      "official_portal": "https://jnanabhumi.ap.gov.in",
+      "helpline": "1902",
+      "summary_en": "Annual financial assistance for food and hostel accommodation expenses of low-income post-matric students studying away from home.",
+      "summary_te": "ఇంటికి దూరంగా ఉండి చదువుకునే తక్కువ ఆదాయ వర్గాల పోస్ట్-మెట్రిక్ విద్యార్థుల భోజన మరియు వసతి ఖర్చుల కోసం వార్షిక ఆర్థిక సహాయం.",
+      "benefits_en": "Rs. 10,000/year for ITI students, Rs. 15,000/year for Polytechnic students, and Rs. 20,000/year for Degree/PG/Professional course students in two installments.",
+      "benefits_te": "ఐటిఐ విద్యార్థులకు సంవత్సరానికి రూ. 10,000, పాలిటెక్నిక్ విద్యార్థులకు రూ. 15,000 మరియు డిగ్రీ/పిజి/ప్రొఫెషనల్ కోర్సు విద్యార్థులకు రూ. 20,000 రెండు విడతల్లో అందిస్తారు.",
+      "eligibility_rules": {
+        "min_age": 16,
+        "max_age": 35,
+        "max_annual_income_inr": 250000,
+        "allowed_occupations": ["student"],
+        "allowed_states": ["Andhra Pradesh"],
+        "allowed_genders": ["any"],
+        "min_landholding_acres": null,
+        "max_landholding_acres": 10.0,
+        "requires_student": true,
+        "rule_section_ref": "Section 1.2 - Hostel Stipend Eligibility"
+      },
+      "sections": [
+        {
+          "section_id": "SEC-VS-1",
+          "section_title_en": "Section 1.2 - Hostel Stipend Eligibility",
+          "section_title_te": "విభాగం 1.2 - వసతి భృతి అర్హత మరియు మొత్తం",
+          "content_en": "Available to post-matric students in Andhra Pradesh whose family income is Rs. 2,50,000 or less and who are not government employees' children. Covers boarding, lodging, and mess bills.",
+          "content_te": "ఆంధ్రప్రదేశ్‌లో రూ. 2,50,000 లోపు వార్షిక ఆదాయం కలిగిన పోస్ట్-మెట్రిక్ విద్యార్థులకు భోజన మరియు వసతి ఖర్చుల కోసం ఈ సహాయం లభిస్తుంది. ప్రభుత్వ ఉద్యోగుల పిల్లలు అనర్హులు.",
+          "keywords": ["hostel", "boarding", "mess", "20000", "iti", "polytechnic", "degree"],
+          "transliteration_tags": ["vasathi", "hostel", "bhojanam", "mess"]
+        }
+      ]
+    },
+    {
+      "scheme_id": "aarogyasri-health-assurance",
+      "category": "healthcare",
+      "jurisdiction": "AP & TS",
+      "name_en": "Dr. YSR Aarogyasri / Rajiv Aarogyasri Cashless Healthcare",
+      "name_te": "డాక్టర్ వైఎస్ఆర్ ఆరోగ్యశ్రీ / రాజీవ్ ఆరోగ్యశ్రీ నగదు రహిత వైద్య పథకం",
+      "transliteration_tags": [
+        "aarogyasri",
+        "arogyasri",
+        "rajiv arogyasri",
+        "health card",
+        "free hospital",
+        "vaidyam",
+        "operation",
+        "cashless treatment"
+      ],
+      "official_portal": "https://ysraarogyasri.ap.gov.in / https://aarogyasri.telangana.gov.in",
+      "helpline": "104 / 14555",
+      "summary_en": "Universal cashless secondary and tertiary hospitalization coverage for serious medical, surgical, oncology, cardiac, and renal procedures at empanelled network hospitals.",
+      "summary_te": "నమోదిత నెట్‌వర్క్ ఆసుపత్రులలో గుండె, క్యాన్సర్, కిడ్నీ మరియు ఇతర ప్రధాన శస్త్రచికిత్సలకు మరియు వైద్య సేవలకు నగదు రహిత ఆరోగ్య బీమా పథకం.",
+      "benefits_en": "Cashless treatment coverage up to Rs. 10,00,000 (Telangana) to Rs. 25,00,000 (Andhra Pradesh) per family per year covering 3,200+ procedures, diagnostics, follow-up medicines, and post-operative Aasara allowance.",
+      "benefits_te": "కుటుంబానికి సంవత్సరానికి రూ. 10,00,000 (తెలంగాణ) నుండి రూ. 25,00,000 (ఆంధ్రప్రదేశ్) వరకు 3,200కు పైగా శస్త్రచికిత్సలు, పరీక్షలు మరియు మందులకు నగదు రహిత వైద్యం.",
+      "eligibility_rules": {
+        "min_age": 0,
+        "max_age": 120,
+        "max_annual_income_inr": 500000,
+        "allowed_occupations": ["any"],
+        "allowed_states": ["Andhra Pradesh", "Telangana"],
+        "allowed_genders": ["any"],
+        "min_landholding_acres": null,
+        "max_landholding_acres": null,
+        "requires_student": false,
+        "rule_section_ref": "Section 2.1 - Income & Ration Card Coverage"
+      },
+      "sections": [
+        {
+          "section_id": "SEC-AR-1",
+          "section_title_en": "Section 1.1 - Covered Medical Procedures",
+          "section_title_te": "విభాగం 1.1 - వర్తించే వైద్య సేవలు",
+          "content_en": "Covers 3,257 medical and surgical procedures including cardiac surgery, cancer chemotherapy, dialysis, neurosurgery, orthopedics, and neonatal care with zero out-of-pocket payment at empanelled hospitals.",
+          "content_te": "గుండె శస్త్రచికిత్సలు, క్యాన్సర్ చికిత్స, డయాలసిస్, న్యూరో సర్జరీ, ఎముకల చికిత్స మరియు నవజాత శిశు వైద్యంతో సహా 3,257 చికిత్సలకు ఎటువంటి ఖర్చు లేకుండా నగదు రహిత సేవలు లభిస్తాయి.",
+          "keywords": ["hospital", "surgery", "cancer", "cardiac", "dialysis", "cashless", "medical"],
+          "transliteration_tags": ["vaidyam", "aasupatri", "hospital", "operation", "arogya"]
+        },
+        {
+          "section_id": "SEC-AR-2",
+          "section_title_en": "Section 2.1 - Income & Ration Card Coverage",
+          "section_title_te": "విభాగం 2.1 - ఆదాయ పరిమితి మరియు రేషన్ కార్డు అర్హత",
+          "content_en": "Families residing in Andhra Pradesh or Telangana with annual family income up to Rs. 5,00,000 (or holding BPL/White Ration Card / Rice Card) are eligible across all ages and occupations.",
+          "content_te": "ఆంధ్రప్రదేశ్ లేదా తెలంగాణలో నివసిస్తూ వార్షిక కుటుంబ ఆదాయం రూ. 5,00,000 లోపు ఉన్న లేదా తెల్ల రేషన్ కార్డు / రైస్ కార్డు కలిగిన అన్ని వయసుల కుటుంబాలు అర్హులు.",
+          "keywords": ["5 lakh", "white ration card", "rice card", "bpl", "family coverage"],
+          "transliteration_tags": ["ration card", "rice card", "aarogyasri card"]
+        }
+      ]
+    },
+    {
+      "scheme_id": "pmay-indirammaindlu-housing",
+      "category": "housing",
+      "jurisdiction": "AP & TS",
+      "name_en": "Indiramma Indlu & PMAY Affordable Housing Grant",
+      "name_te": "ఇందిరమ్మ ఇండ్లు మరియు పిఎంఏవై పేదల గృహ నిర్మాణ పథకం",
+      "transliteration_tags": [
+        "indiramma indlu",
+        "pmay",
+        "pedalandariki illu",
+        "housing scheme",
+        "illu kattukovadaniki",
+        "house site",
+        "gruha nirmanam"
+      ],
+      "official_portal": "https://pmaymis.gov.in / https://housing.ap.gov.in",
+      "helpline": "1800-11-6163",
+      "summary_en": "Capital financial subsidy for houseless and kutcha-house families in rural and urban areas to construct a permanent pucca weather-proof dwelling.",
+      "summary_te": "సొంత పక్కా ఇల్లు లేని లేదా పూరి గుడిసెల్లో నివసిస్తున్న గ్రామీణ మరియు పట్టణ పేద కుటుంబాలకు శాశ్వత పక్కా ఇల్లు నిర్మించుకోవడానికి ఆర్థిక సబ్సిడీ పథకం.",
+      "benefits_en": "Financial assistance of Rs. 1,80,000 to Rs. 5,00,000 per dwelling unit released in stage-wise installments (basement, lintel, roof slab, completion), with priority for women-headed households.",
+      "benefits_te": "ఇంటి నిర్మాణ దశల వారీగా (పునాది, లింటెల్, స్లాబ్, పూర్తి) యూనిట్‌కు రూ. 1,80,000 నుండి రూ. 5,00,000 వరకు ఆర్థిక సహాయం. మహిళల పేరుపై ఇంటి మంజూరుకు ప్రాధాన్యత.",
+      "eligibility_rules": {
+        "min_age": 18,
+        "max_age": 80,
+        "max_annual_income_inr": 300000,
+        "allowed_occupations": ["any"],
+        "allowed_states": ["Andhra Pradesh", "Telangana", "All India"],
+        "allowed_genders": ["any"],
+        "min_landholding_acres": null,
+        "max_landholding_acres": 2.5,
+        "requires_student": false,
+        "rule_section_ref": "Section 2.2 - Houseless & Income Threshold"
+      },
+      "sections": [
+        {
+          "section_id": "SEC-HS-1",
+          "section_title_en": "Section 1.1 - Stage-wise Construction Grant",
+          "section_title_te": "విభాగం 1.1 - దశల వారీ గృహ నిర్మాణ సహాయం",
+          "content_en": "Grants are geo-tagged and released directly to the female head of household's bank account across four construction milestones: foundation, roof-level, slab completion, and finishing.",
+          "content_te": "నిర్మాణ దశలను జియో-ట్యాగ్ చేసి పునాది, గోడలు, స్లాబ్ మరియు పూర్తి దశల్లో మహిళా లబ్ధిదారుని బ్యాంకు ఖాతాలో నగదు జమ చేస్తారు.",
+          "keywords": ["housing", "pucca house", "subsidy", "geo-tag", "women ownership", "installment"],
+          "transliteration_tags": ["illu", "indlu", "gruha", "nirmanam"]
+        },
+        {
+          "section_id": "SEC-HS-2",
+          "section_title_en": "Section 2.2 - Houseless & Income Threshold",
+          "section_title_te": "విభాగం 2.2 - ఇల్లు లేనివారు మరియు ఆదాయ అర్హత",
+          "content_en": "Applicant must be at least 18 years old, must not already own a pucca house anywhere in India, must have annual family income at or below Rs. 3,00,000 (EWS/LIG), and agricultural landholding under 2.5 acres.",
+          "content_te": "దరఖాస్తుదారుకు 18 ఏళ్లు నిండి ఉండాలి. దేశంలో ఎక్కడా సొంత పక్కా ఇల్లు ఉండకూడదు. కుటుంబ వార్షిక ఆదాయం రూ. 3,00,000 లోపు మరియు భూమి 2.5 ఎకరాల లోపు ఉండాలి.",
+          "keywords": ["ews", "lig", "no pucca house", "3 lakh", "housing eligibility"],
+          "transliteration_tags": ["pakka illu", "aadayam", "arhata"]
+        }
+      ]
+    },
+    {
+      "scheme_id": "pm-mudra-msme-loan",
+      "category": "msme_loan",
+      "jurisdiction": "All India (Central)",
+      "name_en": "Pradhan Mantri MUDRA Yojana (PMMY) Micro-Enterprise Loan",
+      "name_te": "ప్రధాన మంత్రి ముద్రా యోజన (PMMY) సూక్ష్మ వ్యాపార రుణ పథకం",
+      "transliteration_tags": [
+        "mudra loan",
+        "pmmy",
+        "vyaparam runam",
+        "chinna vyaparam",
+        "shishu kishore tarun",
+        "msme loan",
+        "self employment loan"
+      ],
+      "official_portal": "https://www.mudra.org.in / https://www.jansamarth.in",
+      "helpline": "1800-180-1111",
+      "summary_en": "Collateral-free institutional credit up to Rs. 10 lakh (and Rs. 20 lakh under Tarun Plus) for non-farm micro and small businesses, artisans, shopkeepers, and service providers.",
+      "summary_te": "చిన్న వ్యాపారులు, చేతివృత్తులవారు, దుకాణదారులు మరియు సేవా రంగ సూక్ష్మ సంస్థలకు ఎటువంటి పూచీకత్తు లేకుండా రూ. 10 లక్షల వరకు బ్యాంకు రుణ సదుపాయం.",
+      "benefits_en": "Three loan tiers: Shishu (up to Rs. 50,000), Kishore (Rs. 50,001 to Rs. 5 lakh), and Tarun (Rs. 5 lakh to Rs. 10 lakh) with zero collateral security and flexible working-capital repayment.",
+      "benefits_te": "శిశు (రూ. 50,000 వరకు), కిశోర్ (రూ. 50,001 నుండి రూ. 5 లక్షలు), తరుణ్ (రూ. 5 లక్షల నుండి రూ. 10 లక్షలు) విభాగాలలో పూచీకత్తు లేని వ్యాపార రుణాలు.",
+      "eligibility_rules": {
+        "min_age": 18,
+        "max_age": 65,
+        "max_annual_income_inr": 1500000,
+        "allowed_occupations": ["entrepreneur", "self_employed", "artisan", "shopkeeper", "msme_owner"],
+        "allowed_states": ["Andhra Pradesh", "Telangana", "All India"],
+        "allowed_genders": ["any"],
+        "min_landholding_acres": null,
+        "max_landholding_acres": null,
+        "requires_student": false,
+        "rule_section_ref": "Section 2.1 - Non-Farm Micro-Enterprise Criteria"
+      },
+      "sections": [
+        {
+          "section_id": "SEC-MD-1",
+          "section_title_en": "Section 1.1 - Shishu, Kishore & Tarun Loan Tiers",
+          "section_title_te": "విభాగం 1.1 - శిశు, కిశోర్ మరియు తరుణ్ రుణ శ్రేణులు",
+          "content_en": "MUDRA loans are sanctioned without collateral through public/private banks, RRBs, and MFIs under Shishu (up to Rs. 50,000), Kishore (up to Rs. 5,00,000), and Tarun (up to Rs. 10,00,000) for income-generating non-farm activities.",
+          "content_te": "వ్యవసాయేతర ఆదాయ వనరుల వ్యాపారాల కోసం ప్రభుత్వ, ప్రైవేట్ మరియు గ్రామీణ బ్యాంకుల ద్వారా పూచీకత్తు లేకుండా శిశు (రూ. 50 వేలు), కిశోర్ (రూ. 5 లక్షలు), తరుణ్ (రూ. 10 లక్షలు) రుణాలు మంజూరు చేస్తారు.",
+          "keywords": ["shishu", "kishore", "tarun", "collateral-free", "business loan", "msme", "mudra"],
+          "transliteration_tags": ["mudra", "runam", "vyaparam", "bank loan"]
+        },
+        {
+          "section_id": "SEC-MD-2",
+          "section_title_en": "Section 2.1 - Non-Farm Micro-Enterprise Criteria",
+          "section_title_te": "విభాగం 2.1 - సూక్ష్మ వ్యాపార అర్హతలు",
+          "content_en": "Any Indian citizen aged 18 to 65 who is an entrepreneur, shopkeeper, artisan, or self-employed individual with a viable non-farm manufacturing, trading, or service business plan and no prior bank loan default can apply.",
+          "content_te": "18 నుండి 65 సంవత్సరాల వయస్సు గల చిన్న వ్యాపారులు, చేతివృత్తిదారులు, స్వయం ఉపాధి పొందుతున్నవారు మరియు గతంలో బ్యాంకు రుణ బకాయిలు లేని వారు దరఖాస్తు చేసుకోవచ్చు.",
+          "keywords": ["non-farm", "artisan", "shopkeeper", "self-employed", "18-65", "no default"],
+          "transliteration_tags": ["swayam upadhi", "vyapari", "artisan"]
+        }
+      ]
+    },
+    {
+      "scheme_id": "pmegp-msme-subsidy",
+      "category": "msme_loan",
+      "jurisdiction": "All India (Central)",
+      "name_en": "Prime Minister's Employment Generation Programme (PMEGP) Margin Subsidy",
+      "name_te": "ప్రధాన మంత్రి ఉపాధి కల్పన కార్యక్రమం (PMEGP) సబ్సిడీ రుణ పథకం",
+      "transliteration_tags": [
+        "pmegp",
+        "kvib",
+        "kvic",
+        "industry subsidy",
+        "parisrama loan",
+        "margin money subsidy",
+        "new business subsidy"
+      ],
+      "official_portal": "https://www.kviconline.gov.in/pmegpeportal",
+      "helpline": "1800-3000-0034",
+      "summary_en": "Credit-linked capital subsidy scheme administered by KVIC/DIC for setting up new micro-enterprises in manufacturing and service sectors.",
+      "summary_te": "తయారీ మరియు సేవా రంగాలలో కొత్త సూక్ష్మ పరిశ్రమల స్థాపన కోసం KVIC/DIC ద్వారా అందించే రుణ ఆధారిత మూలధన సబ్సిడీ పథకం.",
+      "benefits_en": "Government margin money subsidy of 15% to 35% of project cost (35% for rural SC/ST/OBC/Women/Minority applicants; 25% for urban special category), with maximum project cost up to Rs. 50 lakh for manufacturing.",
+      "benefits_te": "ప్రాజెక్ట్ వ్యయంలో 15% నుండి 35% వరకు ప్రభుత్వ మార్జిన్ మనీ సబ్సిడీ (గ్రామీణ మహిళలు/SC/ST/OBC లకు 35%). తయారీ రంగ ప్రాజెక్టులకు గరిష్టంగా రూ. 50 లక్షల వరకు రుణం.",
+      "eligibility_rules": {
+        "min_age": 18,
+        "max_age": 65,
+        "max_annual_income_inr": 1200000,
+        "allowed_occupations": ["entrepreneur", "self_employed", "unemployed_youth", "msme_owner"],
+        "allowed_states": ["Andhra Pradesh", "Telangana", "All India"],
+        "allowed_genders": ["any"],
+        "min_landholding_acres": null,
+        "max_landholding_acres": null,
+        "requires_student": false,
+        "rule_section_ref": "Section 2.1 - New Enterprise & Educational Qualification"
+      },
+      "sections": [
+        {
+          "section_id": "SEC-PG-1",
+          "section_title_en": "Section 2.1 - New Enterprise & Educational Qualification",
+          "section_title_te": "విభాగం 2.1 - కొత్త పరిశ్రమ మరియు విద్యార్హత నిబంధనలు",
+          "content_en": "Only new micro-enterprise projects are eligible (not existing units). Applicants must be at least 18 years old; for projects above Rs. 10 lakh in manufacturing or Rs. 5 lakh in services, minimum 8th standard pass is required.",
+          "content_te": "కేవలం కొత్త సూక్ష్మ పరిశ్రమలకు మాత్రమే ఈ పథకం వర్తిస్తుంది. దరఖాస్తుదారుకు 18 ఏళ్లు నిండి ఉండాలి. తయారీలో రూ. 10 లక్షల పైన ప్రాజెక్టులకు కనీసం 8వ తరగతి ఉత్తీర్ణత అవసరం.",
+          "keywords": ["pmegp", "35% subsidy", "manufacturing", "8th pass", "new enterprise", "kvic"],
+          "transliteration_tags": ["parisrama", "subsidy", "kottha vyaparam"]
+        }
+      ]
+    },
+    {
+      "scheme_id": "ntr-bharosa-aasara-pension",
+      "category": "pension",
+      "jurisdiction": "AP & TS",
+      "name_en": "NTR Bharosa / Aasara Social Security Pension Scheme",
+      "name_te": "ఎన్టీఆర్ భరోసా / ఆసరా సామాజిక భద్రతా పెన్షన్ పథకం",
+      "transliteration_tags": [
+        "ntr bharosa",
+        "ysr pension kanuka",
+        "aasara pension",
+        "cheyutha pension",
+        "vruddhapya pinchanu",
+        "widow pension",
+        "old age pension",
+        "viklangula pension"
+      ],
+      "official_portal": "https://sspensions.ap.gov.in / https://www.aasara.telangana.gov.in",
+      "helpline": "1902",
+      "summary_en": "Monthly social security cash pension delivered to senior citizens, widows, persons with disabilities, toddy tappers, weavers, and single women from low-income families.",
+      "summary_te": "తక్కువ ఆదాయ కుటుంబాలలోని వృద్ధులు, వితంతువులు, దివ్యాంగులు, గీత కార్మికులు, చేనేత కార్మికులు మరియు ఒంటరి మహిళలకు నెలవారీ సామాజిక భద్రతా పింఛను పథకం.",
+      "benefits_en": "Monthly pension of Rs. 4,000 for old age/widow/weaver/toddy tapper categories (AP) or Rs. 2,016 (TS), and Rs. 6,000 to Rs. 15,000 for severely disabled / dialysis beneficiaries.",
+      "benefits_te": "వృద్ధులు/వితంతువులు/చేనేత కార్మికులకు నెలకు రూ. 4,000 (ఆంధ్రప్రదేశ్) లేదా రూ. 2,016 (తెలంగాణ), మరియు దివ్యాంగులకు రూ. 6,000 నుండి రూ. 15,000 వరకు నెలవారీ పింఛను.",
+      "eligibility_rules": {
+        "min_age": 60,
+        "max_age": 120,
+        "max_annual_income_inr": 150000,
+        "allowed_occupations": ["senior_citizen", "retired", "unemployed", "agricultural_worker", "artisan", "homemaker"],
+        "allowed_states": ["Andhra Pradesh", "Telangana"],
+        "allowed_genders": ["any"],
+        "min_landholding_acres": null,
+        "max_landholding_acres": 3.0,
+        "requires_student": false,
+        "rule_section_ref": "Section 2.1 - Age, Income & BPL Verification"
+      },
+      "sections": [
+        {
+          "section_id": "SEC-PN-1",
+          "section_title_en": "Section 1.1 - Pension Categories & Monthly Amounts",
+          "section_title_te": "విభాగం 1.1 - పింఛను వర్గాలు మరియు నెలవారీ మొత్తం",
+          "content_en": "Senior citizens (60+ years), widows, persons with >=40% disability (SADAREM certificate), handloom weavers, and chronic kidney patients receive monthly doorstep/DBT pension support.",
+          "content_te": "60 ఏళ్లు పైబడిన వృద్ధులు, వితంతువులు, 40% కంటే ఎక్కువ వైకల్యం ఉన్న దివ్యాంగులు (సదరం సర్టిఫికెట్), చేనేత కార్మికులకు ప్రతి నెల పింఛను అందిస్తారు.",
+          "keywords": ["pension", "60+", "senior citizen", "widow", "disability", "sadarem", "monthly"],
+          "transliteration_tags": ["pinchanu", "vruddhapya", "musali", "vidhava", "aasara"]
+        },
+        {
+          "section_id": "SEC-PN-2",
+          "section_title_en": "Section 2.1 - Age, Income & BPL Verification",
+          "section_title_te": "విభాగం 2.1 - వయస్సు, ఆదాయం మరియు బిపిఎల్ ధృవీకరణ",
+          "content_en": "For standard old-age social security pension, applicant must be aged 60 or above, belong to a BPL household in Andhra Pradesh or Telangana with annual family income up to Rs. 1,50,000, hold less than 3 acres of wet land, and not draw any government employee pension.",
+          "content_te": "సాధారణ వృద్ధాప్య పింఛను కోసం దరఖాస్తుదారు వయస్సు 60 సంవత్సరాలు లేదా అంతకంటే ఎక్కువ ఉండాలి. కుటుంబ వార్షిక ఆదాయం రూ. 1,50,000 లోపు మరియు 3 ఎకరాల లోపు మాగాణి భూమి ఉండాలి. ప్రభుత్వ పింఛను పొందుతున్నవారు అనర్హులు.",
+          "keywords": ["age 60", "1.5 lakh", "bpl", "no govt pension", "3 acres"],
+          "transliteration_tags": ["vayasu 60", "aadayam", "ration card"]
+        }
+      ]
+    },
+    {
+      "scheme_id": "atal-pension-yojana",
+      "category": "pension",
+      "jurisdiction": "All India (Central)",
+      "name_en": "Atal Pension Yojana (APY) Contributory Retirement Scheme",
+      "name_te": "అటల్ పెన్షన్ యోజన (APY) కార్మిక పదవీ విరమణ పింఛను పథకం",
+      "transliteration_tags": [
+        "atal pension",
+        "apy",
+        "60 years pension",
+        "unorganized worker pension",
+        "bank pension scheme"
+      ],
+      "official_portal": "https://www.npscra.nsdl.co.in/scheme-details.php",
+      "helpline": "1800-110-069",
+      "summary_en": "Government-backed guaranteed monthly pension scheme for unorganized sector workers aged 18 to 40, providing fixed lifelong pension after turning 60.",
+      "summary_te": "అసంఘటిత రంగ కార్మికులకు (18 నుండి 40 సంవత్సరాల వయస్సు) 60 ఏళ్లు నిండిన తర్వాత జీవితాంతం కనీస నెలవారీ పింఛను హామీ ఇచ్చే కేంద్ర ప్రభుత్వ పథకం.",
+      "benefits_en": "Guaranteed monthly pension of Rs. 1,000, Rs. 2,000, Rs. 3,000, Rs. 4,000, or Rs. 5,000 starting at age 60, with spousal continuation and nominee corpus return.",
+      "benefits_te": "60 ఏళ్ల తర్వాత నెలకు రూ. 1,000 నుండి రూ. 5,000 వరకు హామీ పింఛను, జీవిత భాగస్వామికి కొనసాగింపు మరియు నామినీకి కార్పస్ వాపసు సదుపాయం.",
+      "eligibility_rules": {
+        "min_age": 18,
+        "max_age": 40,
+        "max_annual_income_inr": 800000,
+        "allowed_occupations": ["agricultural_worker", "artisan", "self_employed", "shopkeeper", "worker", "homemaker", "farmer"],
+        "allowed_states": ["Andhra Pradesh", "Telangana", "All India"],
+        "allowed_genders": ["any"],
+        "min_landholding_acres": null,
+        "max_landholding_acres": null,
+        "requires_student": false,
+        "rule_section_ref": "Section 1.1 - Enrolment Age & Non-Taxpayer Rule"
+      },
+      "sections": [
+        {
+          "section_id": "SEC-APY-1",
+          "section_title_en": "Section 1.1 - Enrolment Age & Non-Taxpayer Rule",
+          "section_title_te": "విభాగం 1.1 - చేరే వయస్సు మరియు ఆదాయపు పన్ను నిబంధన",
+          "content_en": "Indian citizens aged 18 to 40 with a savings bank or post office account who are NOT income tax payers (per October 2022 amendment) can enroll for at least 20 years of contribution.",
+          "content_te": "18 నుండి 40 సంవత్సరాల మధ్య వయస్సు కలిగి, బ్యాంకు లేదా పోస్టాఫీసు పొదుపు ఖాతా ఉన్నవారు మరియు ఆదాయపు పన్ను చెల్లింపుదారులు కాని వారు కనీసం 20 ఏళ్ల చందాతో చేరవచ్చు.",
+          "keywords": ["18 to 40", "atal pension", "apy", "non-taxpayer", "bank account", "5000 pension"],
+          "transliteration_tags": ["atal", "apy", "pinchanu", "bank"]
+        }
+      ]
+    },
+    {
+      "scheme_id": "amma-vodi-talliki-vandanam",
+      "category": "scholarship",
+      "jurisdiction": "Andhra Pradesh",
+      "name_en": "Talliki Vandanam / Amma Vodi Schooling Support Scheme",
+      "name_te": "తల్లికి వందనం / అమ్మ ఒడి పాఠశాల విద్యా ప్రోత్సాహక పథకం",
+      "transliteration_tags": [
+        "talliki vandanam",
+        "amma vodi",
+        "badi dabbulu",
+        "mother schooling grant",
+        "school children",
+        "class 1 to 12"
+      ],
+      "official_portal": "https://gsws-nbm.ap.gov.in",
+      "helpline": "1902",
+      "summary_en": "Annual cash incentive credited to mothers or guardians from below-poverty-line families to prevent school dropouts and encourage enrollment from Class 1 to Class 12.",
+      "summary_te": "1వ తరగతి నుండి 12వ తరగతి (ఇంటర్) వరకు పిల్లలను బడికి పంపే పేద కుటుంబాల తల్లులకు బడి మానేయడం నివారించేందుకు అందించే వార్షిక ప్రోత్సాహక ఆర్థిక సహాయం.",
+      "benefits_en": "Rs. 15,000 per school-going child per academic year credited directly to the mother's bank account, subject to 75% school attendance.",
+      "benefits_te": "75% పాఠశాల హాజరుకు లోబడి చదువుకునే ప్రతి విద్యార్థికి సంవత్సరానికి రూ. 15,000 తల్లి బ్యాంకు ఖాతాలోకి నేరుగా జమ చేయబడుతుంది.",
+      "eligibility_rules": {
+        "min_age": 18,
+        "max_age": 65,
+        "max_annual_income_inr": 144000,
+        "allowed_occupations": ["homemaker", "worker", "agricultural_worker", "farmer", "self_employed", "artisan"],
+        "allowed_states": ["Andhra Pradesh"],
+        "allowed_genders": ["female"],
+        "min_landholding_acres": null,
+        "max_landholding_acres": 3.0,
+        "requires_student": false,
+        "rule_section_ref": "Section 2.1 - Mother Beneficiary & School Attendance Rules"
+      },
+      "sections": [
+        {
+          "section_id": "SEC-TV-1",
+          "section_title_en": "Section 2.1 - Mother Beneficiary & School Attendance Rules",
+          "section_title_te": "విభాగం 2.1 - తల్లి లబ్ధిదారు మరియు పాఠశాల హాజరు నియమాలు",
+          "content_en": "Benefit is payable to the mother (or female guardian) residing in Andhra Pradesh with annual family income under Rs. 1,44,000 (white ration card), wet land under 3 acres, and school-going child in Classes 1 to 12 maintaining at least 75% attendance.",
+          "content_te": "ఆంధ్రప్రదేశ్‌లో నివసిస్తూ రూ. 1,44,000 లోపు కుటుంబ ఆదాయం, 3 ఎకరాల లోపు మాగాణి భూమి కలిగి, 1 నుండి 12వ తరగతి వరకు 75% హాజరుతో చదువుతున్న పిల్లల తల్లికి ఈ సహాయం అందుతుంది.",
+          "keywords": ["mother", "school", "class 1 to 12", "15000", "75% attendance", "talliki vandanam", "amma vodi"],
+          "transliteration_tags": ["talli", "amma", "badi", "school", "talliki vandanam"]
+        }
+      ]
+    }
+  ]
+}

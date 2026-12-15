@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrajaSahaya | Regional Language Govt Scheme Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-emblem" aria-hidden="true">PS</div>
+        <div>
+          <h1 id="app-title">PrajaSahaya — Govt Welfare Scheme Assistant</h1>
+          <p id="app-subtitle" class="subtitle">
+            Verified English &amp; Telugu (తెలుగు) policy RAG with strict zero-hallucination citations &amp; eligibility checks
+          </p>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <span id="health-pill" class="health-pill">Checking corpus...</span>
+        <div class="lang-toggle" role="group" aria-label="Language toggle">
+          <button type="button" class="lang-btn active" data-lang="bilingual">Bilingual / ద్విభాషా</button>
+          <button type="button" class="lang-btn" data-lang="en">English</button>
+          <button type="button" class="lang-btn" data-lang="te">తెలుగు</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-tabs" aria-label="Primary sections">
+    <div class="container tabs-inner">
+      <button type="button" class="tab-btn active" data-tab="qa" id="tab-btn-qa">
+        RAG Q&amp;A Assistant
+      </button>
+      <button type="button" class="tab-btn" data-tab="eligibility" id="tab-btn-eligibility">
+        Eligibility Wizard
+      </button>
+      <button type="button" class="tab-btn" data-tab="schemes" id="tab-btn-schemes">
+        Verified Schemes (10)
+      </button>
+    </div>
+  </nav>
+
+  <main class="container main-content">
+    <!-- TAB 1: RAG Q&A -->
+    <section id="tab-qa" class="tab-panel active">
+      <div class="card qa-layout">
+        <div class="qa-header">
+          <div>
+            <h2 id="qa-heading">Ask About Welfare Schemes (English, తెలుగు, or Romanized Telugu)</h2>
+            <p id="qa-desc" class="muted">
+              Answers are strictly synthesized from verified scheme sections. Out-of-scope questions trigger safe abstention.
+            </p>
+          </div>
+          <div class="sample-chips" id="sample-chips">
+            <button type="button" class="chip" data-query="What is the landholding limit and annual benefit for Rythu Bharosa farmer support?">
+              Farmer Support (EN)
+            </button>
+            <button type="button" class="chip" data-query="రైతు భరోసా పథకం అర్హత మరియు ఆర్థిక సహాయం ఎంత?">
+              రైతు భరోసా (తెలుగు)
+            </button>
+            <button type="button" class="chip" data-query="ఆరోగ్యశ్రీ నగదు రహిత వైద్యం ఆదాయ పరిమితి ఎంత?">
+              ఆరోగ్యశ్రీ (తెలుగు)
+            </button>
+            <button type="button" class="chip" data-query="vidya deevena scholarship fee reimbursement attendance rule">
+              Vidya Deevena (Translit)
+            </button>
+            <button type="button" class="chip" data-query="What are the Shishu Kishore Tarun tiers in MUDRA MSME loan?">
+              MUDRA Loan (EN)
+            </button>
+            <button type="button" class="chip chip-warn" data-query="What is the weather forecast for Tokyo tomorrow?">
+              Out-of-Scope Test
+            </button>
+          </div>
+        </div>
+
+        <div id="chat-messages" class="chat-messages" aria-live="polite">
+          <div class="chat-welcome">
+            <p id="welcome-text">
+              Ask any question about scholarships, farmer support, cashless healthcare, housing grants, MSME loans, or pensions. Click any citation badge below an answer to inspect the exact verified policy section.
+            </p>
+          </div>
+        </div>
+
+        <form id="ask-form" class="ask-form">
+          <input
+            type="text"
+            id="ask-input"
+            placeholder="Type your question in English, తెలుగు (e.g. విద్యా దీవెన అర్హత?), or transliteration..."
+            maxlength="600"
+            required
+          />
+          <button type="submit" id="ask-submit" class="btn-primary">Ask Assistant</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- TAB 2: ELIGIBILITY WIZARD -->
+    <section id="tab-eligibility" class="tab-panel">
+      <div class="eligibility-grid">
+        <div class="card">
+          <h2 id="elig-heading">Interactive Eligibility Wizard</h2>
+          <p id="elig-desc" class="muted">
+            Deterministic rule-based checker evaluating age, income, occupation, state, gender, and landholding against verified rules.
+          </p>
+
+          <div class="persona-bar">
+            <span class="persona-label" id="persona-label">Quick Personas:</span>
+            <button type="button" class="chip persona-btn" data-persona="farmer">AP Small Farmer</button>
+            <button type="button" class="chip persona-btn" data-persona="student">College Student</button>
+            <button type="button" class="chip persona-btn" data-persona="senior">Senior Citizen</button>
+            <button type="button" class="chip persona-btn" data-persona="msme">MSME Entrepreneur</button>
+          </div>
+
+          <form id="eligibility-form" class="wizard-form">
+            <div class="form-row">
+              <label for="elig-age" id="lbl-age">Age (Years)</label>
+              <input type="number" id="elig-age" min="0" max="120" value="35" required />
+            </div>
+            <div class="form-row">
+              <label for="elig-income" id="lbl-income">Annual Family Income (INR)</label>
+              <input type="number" id="elig-income" min="0" step="1000" value="180000" required />
+            </div>
+            <div class="form-row">
+              <label for="elig-occupation" id="lbl-occupation">Occupation</label>
+              <select id="elig-occupation" required>
+                <option value="farmer">Farmer / రైతు</option>
+                <option value="tenant_farmer">Tenant Farmer / కౌలు రైతు</option>
+                <option value="agricultural_worker">Agricultural Worker / వ్యవసాయ కూలీ</option>
+                <option value="student">Student / విద్యార్థి</option>
+                <option value="entrepreneur">Entrepreneur / వ్యాపారవేత్త</option>
+                <option value="self_employed">Self Employed / స్వయం ఉపాధి</option>
+                <option value="shopkeeper">Shopkeeper / దుకాణదారుడు</option>
+                <option value="artisan">Artisan / చేతివృత్తిదారు</option>
+                <option value="msme_owner">MSME Owner / సూక్ష్మ పరిశ్రమ</option>
+                <option value="senior_citizen">Senior Citizen / వృద్ధులు</option>
+                <option value="homemaker">Homemaker / గృహిణి</option>
+                <option value="unemployed_youth">Unemployed Youth / నిరుద్యోగి</option>
+                <option value="salaried_govt">Govt Employee / ప్రభుత్వ ఉద్యోగి</option>
+                <option value="salaried_private">Private Salaried / ప్రైవేట్ ఉద్యోగి</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="elig-state" id="lbl-state">State</label>
+              <select id="elig-state" required>
+                <option value="Andhra Pradesh">Andhra Pradesh / ఆంధ్రప్రదేశ్</option>
+                <option value="Telangana">Telangana / తెలంగాణ</option>
+                <option value="All India">Other Indian State (Central Schemes Only)</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="elig-gender" id="lbl-gender">Gender</label>
+              <select id="elig-gender" required>
+                <option value="female">Female / మహిళ</option>
+                <option value="male">Male / పురుషుడు</option>
+                <option value="other">Other / ఇతర</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="elig-land" id="lbl-land">Cultivable Landholding (Acres)</label>
+              <input type="number" id="elig-land" min="0" max="1000" step="0.1" value="2.0" required />
+            </div>
+            <div class="form-row full-span">
+              <label for="elig-scheme" id="lbl-scheme">Target Scheme (Optional)</label>
+              <select id="elig-scheme">
+                <option value="">Check All 10 Verified Schemes</option>
+              </select>
+            </div>
+            <div class="form-actions full-span">
+              <button type="submit" id="elig-submit" class="btn-primary">Check Eligibility</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="card">
+          <div class="results-header">
+            <h3 id="elig-results-title">Eligibility Verdict</h3>
+            <span id="elig-summary-badge" class="badge badge-neutral">Run check to view verdicts</span>
+          </div>
+          <div id="elig-results" class="elig-results">
+            <p class="muted">Fill out the citizen profile on the left or pick a quick persona to evaluate eligibility across all 10 welfare schemes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: SCHEMES EXPLORER -->
+    <section id="tab-schemes" class="tab-panel">
+      <div class="card">
+        <div class="schemes-toolbar">
+          <div>
+            <h2 id="schemes-heading">Verified Offline Policy Corpus</h2>
+            <p id="schemes-desc" class="muted">Browse official bilingual scheme summaries, eligibility criteria, and section citations.</p>
+          </div>
+          <div class="schemes-filters">
+            <input type="search" id="scheme-search" placeholder="Search scheme, Telugu name, or keyword..." />
+            <select id="scheme-category">
+              <option value="all">All Categories</option>
+              <option value="farmer_support">Farmer Support</option>
+              <option value="scholarship">Scholarships &amp; Education</option>
+              <option value="healthcare">Healthcare</option>
+              <option value="housing">Housing</option>
+              <option value="msme_loan">MSME Loans</option>
+              <option value="pension">Pensions</option>
+            </select>
+          </div>
+        </div>
+        <div id="schemes-grid" class="schemes-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CITATION / SCHEME DETAIL MODAL -->
+  <div id="citation-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog card">
+      <div class="modal-header">
+        <div>
+          <span id="modal-tag" class="badge badge-info">Verified Citation</span>
+          <h3 id="modal-title"></h3>
+        </div>
+        <button type="button" id="modal-close" class="btn-icon" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

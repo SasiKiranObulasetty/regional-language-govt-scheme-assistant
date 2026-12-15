@@ -1,0 +1,17 @@
+services:
+  scheme-assistant:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - DB_PATH=/app/data/assistant.db
+      - RETRIEVAL_MIN_SCORE=0.18
+      - TOP_K_CITATIONS=3
+    volumes:
+      - scheme_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  scheme_data:
